@@ -1,0 +1,25 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B3D2E"/>
+      <stop offset="100%" stop-color="#15694D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bgGrad3)"/>
+
+  <!-- shield -->
+  <path d="M400 140 L600 220 V420 C600 560 500 640 400 680 C300 640 200 560 200 420 V220 Z" fill="#F7F4ED" opacity="0.06"/>
+  <path d="M400 170 L570 240 V420 C570 540 485 610 400 645 C315 610 230 540 230 420 V240 Z" fill="none" stroke="#D9B84A" stroke-width="3"/>
+
+  <!-- checkmark -->
+  <path d="M330 400 L385 460 L480 340" fill="none" stroke="#D9B84A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- orbiting dots representing 24/7 monitoring -->
+  <g opacity="0.8">
+    <circle cx="400" cy="200" r="6" fill="#D9B84A"/>
+    <circle cx="560" cy="320" r="6" fill="#D9B84A"/>
+    <circle cx="500" cy="540" r="6" fill="#D9B84A"/>
+    <circle cx="300" cy="540" r="6" fill="#D9B84A"/>
+    <circle cx="240" cy="320" r="6" fill="#D9B84A"/>
+  </g>
+</svg>

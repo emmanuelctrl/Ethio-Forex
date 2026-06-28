@@ -1,0 +1,50 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8EDE6"/>
+      <stop offset="100%" stop-color="#D9D2C2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bgGrad2)"/>
+
+  <!-- counter -->
+  <rect x="80" y="500" width="640" height="180" rx="6" fill="#F7F4ED" stroke="#0B3D2E" stroke-width="2"/>
+  <rect x="80" y="500" width="640" height="16" fill="#0B3D2E"/>
+  <rect x="340" y="540" width="120" height="50" rx="4" fill="#C9A227" opacity="0.85"/>
+
+  <!-- glass divider -->
+  <rect x="380" y="260" width="14" height="240" fill="#0B3D2E" opacity="0.12"/>
+
+  <!-- clerk figure left -->
+  <g transform="translate(160,300)">
+    <ellipse cx="40" cy="22" rx="22" ry="24" fill="#2B1B12"/>
+    <path d="M4 110 C4 60 20 46 40 46 C60 46 76 60 76 110 L76 230 L4 230 Z" fill="#0F4A38"/>
+    <rect x="30" y="64" width="20" height="80" fill="#F7F4ED"/>
+  </g>
+
+  <!-- customer figure right -->
+  <g transform="translate(540,290)">
+    <ellipse cx="38" cy="20" rx="20" ry="22" fill="#1E140C"/>
+    <path d="M4 100 C4 56 18 42 38 42 C58 42 72 56 72 100 L72 235 L4 235 Z" fill="#7A2E2E"/>
+  </g>
+
+  <!-- exchange icons floating above counter -->
+  <g transform="translate(330,360)">
+    <circle cx="0" cy="0" r="46" fill="#0B3D2E"/>
+    <text x="0" y="10" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="26" fill="#D9B84A" font-weight="700">ETB</text>
+  </g>
+  <g transform="translate(470,360)">
+    <circle cx="0" cy="0" r="46" fill="#C9A227"/>
+    <text x="0" y="10" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="26" fill="#0B3D2E" font-weight="700">USD</text>
+  </g>
+  <path d="M376 360 L424 360" stroke="#0B3D2E" stroke-width="3" marker-end="url(#arrow)" />
+  <path d="M424 380 L376 380" stroke="#0B3D2E" stroke-width="3" marker-end="url(#arrow2)" />
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="none" stroke="#0B3D2E" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="none" stroke="#0B3D2E" stroke-width="1.5"/>
+    </marker>
+  </defs>
+</svg>
