@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethio Forex Trading S.C. — Your Currency Partner</title>
+<meta name="description" content="Ethio Forex Trading S.C. — Ethiopia's first private foreign currency exchange bureau. Fast, reliable, competitive currency exchange for individuals and businesses in Addis Ababa.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --green-900:#0B3D2E;
+    --green-800:#0F4A38;
+    --green-700:#15694D;
+    --gold-500:#C9A227;
+    --gold-400:#D9B84A;
+    --parchment:#F7F4ED;
+    --sage:#E8EDE6;
+    --ink:#171715;
+    --ink-soft:#4B5048;
+    --line:rgba(23,23,21,0.12);
+    --line-light:rgba(247,244,237,0.18);
+    --white:#FFFFFF;
+    --radius:2px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--parchment);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+
+  h1,h2,h3,h4{
+    font-family:'Fraunces',serif;
+    font-weight:500;
+    line-height:1.08;
+    letter-spacing:-0.01em;
+    color:var(--green-900);
+  }
+
+  .mono{
+    font-family:'JetBrains Mono',monospace;
+    letter-spacing:0.02em;
+  }
+
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.72rem;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--gold-500);
+    display:flex;
+    align-items:center;
+    gap:0.6rem;
+  }
+  .eyebrow::before{
+    content:'';
+    width:18px;height:1px;
+    background:var(--gold-500);
+    display:inline-block;
+  }
+
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 1.6rem;
+  }
+
+  :focus-visible{
+    outline:2px solid var(--gold-500);
+    outline-offset:3px;
+  }
+
+  /* ============ TOP UTILITY BAR ============ */
+  .topbar{
+    background:var(--green-900);
+    color:var(--sage);
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.72rem;
+    letter-spacing:0.02em;
+  }
+  .topbar .wrap{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0.5rem 1.6rem;
+    flex-wrap:wrap;
+    gap:0.4rem;
+  }
+  .topbar a{
+    color:var(--sage);
+    opacity:0.85;
+    transition:opacity .2s;
+  }
+  .topbar a:hover{opacity:1; color:var(--gold-400);}
+  .topbar-links{display:flex; gap:1.4rem; flex-wrap:wrap;}
+
+  /* ============ HEADER / NAV ============ */
+  header.site{
+    background:var(--parchment);
+    border-bottom:1px solid var(--line);
+    position:sticky;
+    top:0;
+    z-index:50;
+  }
+  .nav-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:1.1rem 1.6rem;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:0.7rem;
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:1.25rem;
+    color:var(--green-900);
+  }
+  .brand .mark{
+    width:34px;height:34px;
+    border:1.5px solid var(--green-900);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.68rem;
+    font-weight:500;
+    flex-shrink:0;
+    position:relative;
+  }
+  .brand .mark::after{
+    content:'';
+    position:absolute;
+    inset:4px;
+    border:1px solid var(--gold-500);
+    border-radius:50%;
+  }
+  .brand small{
+    display:block;
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.62rem;
+    letter-spacing:0.1em;
+    color:var(--ink-soft);
+    font-weight:400;
+    text-transform:uppercase;
+    margin-top:0.1rem;
+  }
+
+  nav.primary ul{
+    display:flex;
+    gap:2.1rem;
+    font-size:0.92rem;
+    font-weight:500;
+  }
+  nav.primary a{
+    position:relative;
+    padding:0.2rem 0;
+    color:var(--ink);
+    transition:color .2s;
+  }
+  nav.primary a::after{
+    content:'';
+    position:absolute;
+    left:0; right:0; bottom:-2px;
+    height:2px;
+    background:var(--gold-500);
+    transform:scaleX(0);
+    transform-origin:left;
+    transition:transform .25s ease;
+  }
+  nav.primary a:hover{color:var(--green-700);}
+  nav.primary a:hover::after{transform:scaleX(1);}
+
+  .nav-actions{display:flex; align-items:center; gap:1rem;}
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:0.5rem;
+    font-weight:600;
+    font-size:0.88rem;
+    padding:0.65rem 1.4rem;
+    border-radius:var(--radius);
+    transition:all .2s ease;
+    border:1px solid transparent;
+    cursor:pointer;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:var(--green-900);
+    color:var(--parchment);
+  }
+  .btn-primary:hover{background:var(--green-700);}
+  .btn-ghost{
+    border-color:var(--ink);
+    color:var(--ink);
+  }
+  .btn-ghost:hover{
+    border-color:var(--green-900);
+    background:var(--green-900);
+    color:var(--parchment);
+  }
+  .btn-gold{
+    background:var(--gold-500);
+    color:var(--green-900);
+  }
+  .btn-gold:hover{background:var(--gold-400);}
+
+  .nav-toggle{display:none; background:none; border:none; cursor:pointer;}
+  .nav-toggle span{
+    display:block;width:24px;height:2px;background:var(--ink);
+    margin:5px 0; transition:.25s;
+  }
+
+  /* ============ HERO ============ */
+  .hero{
+    position:relative;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(201,162,39,0.16), transparent 45%),
+      linear-gradient(155deg, var(--green-900) 0%, var(--green-800) 55%, var(--green-700) 100%);
+    color:var(--parchment);
+    overflow:hidden;
+    padding:5.5rem 0 0;
+  }
+  .hero::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background-image:
+      repeating-linear-gradient(90deg, var(--line-light) 0 1px, transparent 1px 120px);
+    opacity:0.5;
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:3rem;
+    align-items:center;
+    position:relative;
+  }
+  .hero-copy h1{
+    color:var(--parchment);
+    font-size:clamp(2.4rem, 4.6vw, 4rem);
+    font-weight:500;
+    margin:1.1rem 0 1.3rem;
+  }
+  .hero-copy h1 em{
+    font-style:italic;
+    color:var(--gold-400);
+    font-weight:400;
+  }
+  .hero-copy p.lede{
+    font-size:1.08rem;
+    max-width:34rem;
+    color:rgba(247,244,237,0.82);
+    margin-bottom:2rem;
+  }
+  .hero-actions{display:flex; gap:1rem; flex-wrap:wrap; margin-bottom:2.6rem;}
+  .hero .eyebrow{color:var(--gold-400);}
+  .hero .eyebrow::before{background:var(--gold-400);}
+
+  .hero-stats{
+    display:flex;
+    gap:2.4rem;
+    border-top:1px solid var(--line-light);
+    padding-top:1.6rem;
+    flex-wrap:wrap;
+  }
+  .hero-stats .stat-num{
+    font-family:'Fraunces',serif;
+    font-size:1.9rem;
+    color:var(--gold-400);
+    font-weight:500;
+  }
+  .hero-stats .stat-label{
+    font-size:0.74rem;
+    color:rgba(247,244,237,0.7);
+    font-family:'JetBrains Mono',monospace;
+    letter-spacing:0.04em;
+    margin-top:0.15rem;
+  }
+
+  /* hero visual: photo card */
+  .hero-visual{
+    position:relative;
+  }
+  .photo-card{
+    position:relative;
+    border:1px solid var(--line-light);
+    background:rgba(247,244,237,0.04);
+    padding:0.6rem;
+    border-radius:3px;
+  }
+  .photo-card img{
+    border-radius:2px;
+    width:100%;
+    height:auto;
+    display:block;
+    filter:saturate(1.02) contrast(1.02);
+  }
+  .photo-caption{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    padding:0.85rem 0.4rem 0.3rem;
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.68rem;
+    color:rgba(247,244,237,0.65);
+    letter-spacing:0.03em;
+  }
+  .photo-caption .tag{color:var(--gold-400);}
+  .badge-floating{
+    position:absolute;
+    top:-1.2rem;
+    left:-1.2rem;
+    background:var(--parchment);
+    color:var(--green-900);
+    padding:0.9rem 1.2rem;
+    border-radius:2px;
+    box-shadow:0 14px 30px -10px rgba(0,0,0,0.45);
+    display:flex;
+    align-items:center;
+    gap:0.7rem;
+    border:1px solid var(--line);
+  }
+  .badge-floating .num{
+    font-family:'Fraunces',serif;
+    font-size:1.6rem;
+    color:var(--gold-500);
+    font-weight:600;
+  }
+  .badge-floating .txt{
+    font-size:0.7rem;
+    line-height:1.25;
+    font-family:'JetBrains Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.03em;
+    color:var(--ink-soft);
+  }
+
+  /* ============ TICKER (signature element) ============ */
+  .ticker-strip{
+    margin-top:4rem;
+    background:var(--green-900);
+    border-top:1px solid var(--line-light);
+    border-bottom:1px solid var(--line-light);
+    overflow:hidden;
+    position:relative;
+  }
+  .ticker-strip::before,
+  .ticker-strip::after{
+    content:'';
+    position:absolute;
+    top:0; bottom:0;
+    width:60px;
+    z-index:2;
+    pointer-events:none;
+  }
+  .ticker-strip::before{
+    left:0;
+    background:linear-gradient(90deg, var(--green-900), transparent);
+  }
+  .ticker-strip::after{
+    right:0;
+    background:linear-gradient(270deg, var(--green-900), transparent);
+  }
+  .ticker-track{
+    display:flex;
+    width:max-content;
+    animation:ticker-scroll 38s linear infinite;
+  }
+  @media (prefers-reduced-motion: reduce){
+    .ticker-track{animation-duration:120s;}
+  }
+  .ticker-item{
+    display:flex;
+    align-items:center;
+    gap:0.6rem;
+    padding:0.85rem 1.8rem;
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.82rem;
+    color:var(--parchment);
+    white-space:nowrap;
+    border-right:1px solid var(--line-light);
+  }
+  .ticker-item .cur{color:var(--gold-400); font-weight:500;}
+  .ticker-item .up{color:#7FBF8C;}
+  .ticker-item .down{color:#D98C7A;}
+  @keyframes ticker-scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+
+  /* ============ SECTION GENERIC ============ */
+  section{padding:5.5rem 0;}
+  .section-head{
+    max-width:42rem;
+    margin-bottom:3rem;
+  }
+  .section-head h2{
+    font-size:clamp(1.9rem, 3vw, 2.6rem);
+    margin-top:0.9rem;
+  }
+  .section-head p{
+    color:var(--ink-soft);
+    margin-top:1rem;
+    font-size:1.02rem;
+  }
+  .rule{
+    height:1px;
+    background:var(--line);
+    border:none;
+    margin:0;
+  }
+
+  /* ============ SERVICES ============ */
+  .services-band{background:var(--white);}
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:0;
+    border:1px solid var(--line);
+  }
+  .service-card{
+    padding:2.4rem 2.1rem;
+    border-right:1px solid var(--line);
+    position:relative;
+    transition:background .25s;
+  }
+  .service-card:last-child{border-right:none;}
+  .service-card:hover{background:var(--sage);}
+  .service-card .idx{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.72rem;
+    color:var(--gold-500);
+    letter-spacing:0.05em;
+  }
+  .service-card h3{
+    font-size:1.3rem;
+    margin:1rem 0 0.8rem;
+  }
+  .service-card p{
+    color:var(--ink-soft);
+    font-size:0.94rem;
+    margin-bottom:1.3rem;
+  }
+  .service-card a.link{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.78rem;
+    color:var(--green-800);
+    border-bottom:1px solid var(--gold-500);
+    padding-bottom:2px;
+  }
+  .service-card a.link:hover{color:var(--green-900);}
+
+  /* ============ ABOUT / STORY ============ */
+  .about-band{
+    background:var(--sage);
+  }
+  .about-grid{
+    display:grid;
+    grid-template-columns:0.95fr 1.05fr;
+    gap:3.5rem;
+    align-items:start;
+  }
+  .about-grid .lede{
+    font-family:'Fraunces',serif;
+    font-size:1.5rem;
+    font-style:italic;
+    color:var(--green-900);
+    line-height:1.4;
+    margin-top:1rem;
+  }
+  .about-body p{
+    margin-bottom:1.1rem;
+    color:var(--ink-soft);
+  }
+  .about-body strong{color:var(--ink); font-weight:600;}
+
+  .shareholder-list{
+    margin-top:2rem;
+    border-top:1px solid var(--line);
+  }
+  .shareholder-list .row{
+    display:flex;
+    justify-content:space-between;
+    padding:0.85rem 0;
+    border-bottom:1px solid var(--line);
+    font-size:0.92rem;
+  }
+  .shareholder-list .row .role{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.7rem;
+    color:var(--ink-soft);
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+  }
+
+  .fact-strip{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:var(--line);
+    margin-top:2.5rem;
+  }
+  .fact-strip .fact{
+    background:var(--sage);
+    padding:1.4rem 1.2rem;
+  }
+  .fact-strip .fact .num{
+    font-family:'Fraunces',serif;
+    font-size:1.7rem;
+    color:var(--green-900);
+  }
+  .fact-strip .fact .lab{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.66rem;
+    color:var(--ink-soft);
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    margin-top:0.2rem;
+  }
+
+  /* ============ TIMELINE / BRANCHES ============ */
+  .branches-band{background:var(--white);}
+  .timeline{
+    position:relative;
+    margin-top:1rem;
+  }
+  .timeline::before{
+    content:'';
+    position:absolute;
+    left:10px;
+    top:8px; bottom:8px;
+    width:1px;
+    background:var(--line);
+  }
+  .t-item{
+    position:relative;
+    padding-left:2.6rem;
+    padding-bottom:2.6rem;
+    display:grid;
+    grid-template-columns:1fr auto;
+    gap:1rem;
+    align-items:start;
+  }
+  .t-item:last-child{padding-bottom:0;}
+  .t-item::before{
+    content:'';
+    position:absolute;
+    left:5px; top:6px;
+    width:11px; height:11px;
+    border-radius:50%;
+    background:var(--parchment);
+    border:2px solid var(--gold-500);
+  }
+  .t-item.open::before{background:var(--gold-500);}
+  .t-item h4{font-size:1.15rem; margin-bottom:0.3rem;}
+  .t-item p{color:var(--ink-soft); font-size:0.92rem;}
+  .t-item .status{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.7rem;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    padding:0.3rem 0.7rem;
+    border-radius:20px;
+    white-space:nowrap;
+    height:fit-content;
+  }
+  .status.live{background:rgba(127,191,140,0.18); color:#3E7A4D;}
+  .status.soon{background:rgba(201,162,39,0.16); color:#92741C;}
+  .t-item .date{
+    display:block;
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.72rem;
+    color:var(--gold-500);
+    margin-bottom:0.3rem;
+  }
+
+  .branch-map-note{
+    margin-top:2.5rem;
+    padding:1.3rem 1.5rem;
+    background:var(--sage);
+    border-left:3px solid var(--gold-500);
+    font-size:0.92rem;
+    color:var(--ink-soft);
+  }
+  .branch-map-note a{
+    color:var(--green-800);
+    font-weight:600;
+    border-bottom:1px solid var(--gold-500);
+  }
+
+  /* ============ RATES PREVIEW ============ */
+  .rates-band{
+    background:var(--green-900);
+    color:var(--parchment);
+  }
+  .rates-band .section-head h2{color:var(--parchment);}
+  .rates-band .section-head p{color:rgba(247,244,237,0.72);}
+  .rates-table{
+    border:1px solid var(--line-light);
+    border-radius:2px;
+    overflow:hidden;
+  }
+  .rates-table .r-head, .rates-table .r-row{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr 1fr;
+    padding:1rem 1.4rem;
+    align-items:center;
+  }
+  .rates-table .r-head{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.68rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--gold-400);
+    background:rgba(247,244,237,0.04);
+  }
+  .rates-table .r-row{
+    border-top:1px solid var(--line-light);
+    font-size:0.94rem;
+    transition:background .2s;
+  }
+  .rates-table .r-row:hover{background:rgba(247,244,237,0.04);}
+  .rates-table .ccy{display:flex; align-items:center; gap:0.7rem; font-weight:500;}
+  .rates-table .ccy .flag{
+    width:26px; height:18px;
+    border-radius:2px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:0.6rem;
+    font-family:'JetBrains Mono',monospace;
+    background:rgba(247,244,237,0.08);
+    border:1px solid var(--line-light);
+  }
+  .rates-table .mono-num{font-family:'JetBrains Mono',monospace;}
+  .rates-disclaimer{
+    margin-top:1.4rem;
+    font-size:0.82rem;
+    color:rgba(247,244,237,0.6);
+    font-family:'JetBrains Mono',monospace;
+  }
+  .rates-cta{margin-top:2rem;}
+
+  /* ============ SOCIAL / FOLLOW ============ */
+  .social-band{background:var(--parchment);}
+  .social-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .social-card{
+    background:var(--white);
+    padding:2rem 2.1rem;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem;
+    transition:background .2s;
+  }
+  .social-card:hover{background:var(--sage);}
+  .social-card .s-left{display:flex; align-items:center; gap:1rem;}
+  .social-icon{
+    width:46px;height:46px;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--green-900);
+    color:var(--gold-400);
+    flex-shrink:0;
+  }
+  .social-icon svg{width:22px;height:22px;}
+  .social-card h4{font-size:1.05rem; color:var(--ink); font-family:'Inter',sans-serif; font-weight:600;}
+  .social-card span{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.78rem;
+    color:var(--ink-soft);
+  }
+  .social-card .go{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.8rem;
+    color:var(--green-800);
+    white-space:nowrap;
+  }
+
+  /* ============ CONTACT ============ */
+  .contact-band{background:var(--sage);}
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:3.5rem;
+  }
+  .contact-info .info-row{
+    display:flex;
+    gap:1rem;
+    padding:1.3rem 0;
+    border-bottom:1px solid var(--line);
+  }
+  .contact-info .info-row:first-child{padding-top:0;}
+  .info-icon{
+    width:40px;height:40px;
+    border-radius:50%;
+    background:var(--white);
+    border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+    color:var(--green-900);
+  }
+  .info-icon svg{width:18px;height:18px;}
+  .info-row .lab{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.68rem;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    color:var(--ink-soft);
+    margin-bottom:0.25rem;
+  }
+  .info-row .val{font-size:1rem; font-weight:500;}
+  .info-row .val a{border-bottom:1px solid var(--gold-500);}
+
+  .contact-form{
+    background:var(--white);
+    border:1px solid var(--line);
+    padding:2.2rem;
+  }
+  .contact-form h3{font-size:1.3rem; margin-bottom:0.4rem;}
+  .contact-form > p{color:var(--ink-soft); font-size:0.92rem; margin-bottom:1.6rem;}
+  .form-row{margin-bottom:1.2rem;}
+  .form-row label{
+    display:block;
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.7rem;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    color:var(--ink-soft);
+    margin-bottom:0.5rem;
+  }
+  .form-row input, .form-row select, .form-row textarea{
+    width:100%;
+    padding:0.75rem 0.9rem;
+    border:1px solid var(--line);
+    background:var(--parchment);
+    font-family:'Inter',sans-serif;
+    font-size:0.94rem;
+    color:var(--ink);
+    border-radius:1px;
+  }
+  .form-row input:focus, .form-row select:focus, .form-row textarea:focus{
+    outline:none;
+    border-color:var(--green-700);
+    background:var(--white);
+  }
+  .form-row textarea{resize:vertical; min-height:90px;}
+  .two-col{display:grid; grid-template-columns:1fr 1fr; gap:1rem;}
+  .form-submit{width:100%; justify-content:center; margin-top:0.4rem;}
+  .form-note{
+    font-size:0.78rem;
+    color:var(--ink-soft);
+    margin-top:1rem;
+    text-align:center;
+  }
+
+  /* ============ FOOTER ============ */
+  footer{
+    background:var(--green-900);
+    color:rgba(247,244,237,0.78);
+    padding-top:4rem;
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 1.1fr;
+    gap:2.5rem;
+    padding-bottom:3rem;
+    border-bottom:1px solid var(--line-light);
+  }
+  .footer-brand .brand{color:var(--parchment);}
+  .footer-brand .mark{border-color:var(--gold-400);}
+  .footer-brand .mark::after{border-color:var(--gold-400);}
+  .footer-brand p{
+    margin-top:1rem;
+    font-size:0.9rem;
+    max-width:22rem;
+    color:rgba(247,244,237,0.65);
+  }
+  footer h5{
+    font-family:'JetBrains Mono',monospace;
+    font-size:0.7rem;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    color:var(--gold-400);
+    margin-bottom:1.1rem;
+  }
+  footer ul li{margin-bottom:0.7rem; font-size:0.92rem;}
+  footer ul a{transition:color .2s;}
+  footer ul a:hover{color:var(--gold-400);}
+  .footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1.6rem 0;
+    font-size:0.78rem;
+    font-family:'JetBrains Mono',monospace;
+    color:rgba(247,244,237,0.55);
+    flex-wrap:wrap;
+    gap:0.8rem;
+  }
+  .footer-socials{display:flex; gap:0.9rem;}
+  .footer-socials a{
+    width:36px;height:36px;
+    border:1px solid var(--line-light);
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    transition:all .2s;
+  }
+  .footer-socials a:hover{background:var(--gold-400); border-color:var(--gold-400); color:var(--green-900);}
+  .footer-socials svg{width:16px;height:16px;}
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 980px){
+    nav.primary{display:none;}
+    .nav-toggle{display:block;}
+    .hero-grid{grid-template-columns:1fr; gap:2.5rem;}
+    .hero-visual{order:-1; max-width:420px;}
+    .services-grid{grid-template-columns:1fr;}
+    .service-card{border-right:none; border-bottom:1px solid var(--line);}
+    .service-card:last-child{border-bottom:none;}
+    .about-grid{grid-template-columns:1fr; gap:2rem;}
+    .fact-strip{grid-template-columns:1fr;}
+    .rates-table .r-head, .rates-table .r-row{grid-template-columns:1.4fr 1fr 1fr;}
+    .rates-table .chg-col{display:none;}
+    .social-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr; gap:2.5rem;}
+    .footer-grid{grid-template-columns:1fr 1fr; gap:2rem;}
+    .two-col{grid-template-columns:1fr;}
+  }
+  @media (max-width: 600px){
+    .hero-stats{gap:1.4rem;}
+    .footer-grid{grid-template-columns:1fr;}
+    .badge-floating{left:0.6rem; top:-1rem; padding:0.7rem 0.9rem;}
+    section{padding:3.5rem 0;}
+    .topbar .wrap{font-size:0.66rem; gap:0.3rem;}
+  }
+
+  /* mobile nav drawer */
+  .mobile-nav{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:var(--green-900);
+    z-index:100;
+    flex-direction:column;
+    padding:2rem 1.6rem;
+  }
+  .mobile-nav.open{display:flex;}
+  .mobile-nav .close-row{display:flex; justify-content:flex-end; margin-bottom:2.5rem;}
+  .mobile-nav .close-row button{background:none;border:none;color:var(--parchment);cursor:pointer;}
+  .mobile-nav ul{display:flex; flex-direction:column; gap:1.6rem;}
+  .mobile-nav a{
+    color:var(--parchment);
+    font-family:'Fraunces',serif;
+    font-size:1.6rem;
+  }
+  .mobile-nav .mn-actions{margin-top:2.5rem; display:flex; flex-direction:column; gap:0.9rem;}
+</style>
+</head>
+<body>
+
+<!-- ============ TOP UTILITY BAR ============ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar-links">
+      <a href="mailto:ethioforex@outlook.com">ethioforex@outlook.com</a>
+      <a href="tel:+251987888844">+251 98 788 8844</a>
+    </div>
+    <div class="topbar-links">
+      <span>Addis Ababa · Beside CBE Headquarters</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap nav-row">
+    <a href="#top" class="brand">
+      <span class="mark">EF</span>
+      <span>
+        Ethio Forex
+        <small>Trading S.C.</small>
+      </span>
+    </a>
+
+    <nav class="primary">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#branches">Branches</a></li>
+        <li><a href="#rates">Rates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#rates" class="btn btn-ghost" style="display:none;">Today's Rate</a>
+      <a href="#contact" class="btn btn-primary">Get in touch</a>
+      <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('mobileNav').classList.add('open')">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE NAV ============ -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="close-row">
+    <button aria-label="Close menu" onclick="document.getElementById('mobileNav').classList.remove('open')">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <ul onclick="document.getElementById('mobileNav').classList.remove('open')">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#branches">Branches</a></li>
+    <li><a href="#rates">Rates</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="mn-actions" onclick="document.getElementById('mobileNav').classList.remove('open')">
+    <a href="#contact" class="btn btn-gold">Get in touch</a>
+    <a href="https://www.tiktok.com/@ethioforex?_r=1&_t=ZS-97aB2L9zwLF" target="_blank" rel="noopener" class="btn btn-ghost" style="color:var(--parchment); border-color:var(--line-light);">Follow on TikTok</a>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<div id="top"></div>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Ethiopia's first private forex bureau · Est. 2024</p>
+        <h1>Your trusted<br><em>currency</em> partner<br>in Ethiopia.</h1>
+        <p class="lede">Ethio Forex Trading S.C. delivers fast, reliable and competitive foreign currency exchange for individuals and businesses — built on transparency, and backed by six Ethiopian founders.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-gold">Visit a branch</a>
+          <a href="#services" class="btn btn-ghost" style="color:var(--parchment); border-color:var(--line-light);">Explore services</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">$1.5M</div>
+            <div class="stat-label">Founding capital</div>
+          </div>
+          <div>
+            <div class="stat-num">6</div>
+            <div class="stat-label">Ethiopian founders</div>
+          </div>
+          <div>
+            <div class="stat-num">No. 1</div>
+            <div class="stat-label">First licensed FX bureau</div>
+          </div>
+          <div>
+            <div class="stat-num">3+</div>
+            <div class="stat-label">Branches in Addis</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-card">
+          <img src="assets/hero.jpg" alt="Ethio Forex leadership and visitors beneath the welcome sign at the Ethiopia Hotel branch reception desk">
+          <div class="photo-caption">
+            <span>Ethiopia Hotel Branch — Addis Ababa</span>
+            <span class="tag">est. 07.10.2024</span>
+          </div>
+        </div>
+        <div class="badge-floating">
+          <span class="num">01</span>
+          <span class="txt">First foreign<br>exchange bureau<br>in Ethiopia's history</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- signature ticker -->
+  <div class="ticker-strip" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack"></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="services-band">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What we offer</p>
+      <h2>Our services</h2>
+      <p>We offer competitive rates across a wide range of currencies, and we focus on delivering quick, efficient service without compromising quality — built on trust and transparency with every client.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="idx mono">01 — Basic</span>
+        <h3>Cash notes exchange</h3>
+        <p>Hard currency buy-and-sell, on the spot. We offer competitive rates for a wide range of currencies, so you get the best value for your money, every time.</p>
+        <a href="#rates" class="link">View today's rate →</a>
+      </div>
+      <div class="service-card">
+        <span class="idx mono">02 — Advanced</span>
+        <h3>Pre-order for travel</h3>
+        <p>Reserve your foreign currency ahead of a trip, and skip the long waits at airports or banks. Tell us your travel dates and we'll have it ready.</p>
+        <a href="#contact" class="link">Request a pre-order →</a>
+      </div>
+      <div class="service-card">
+        <span class="idx mono">03 — Support</span>
+        <h3>Dedicated client support</h3>
+        <p>Our team is on hand to help with any inquiry — from documentation questions to rate checks — because our clients' needs always come first.</p>
+        <a href="#contact" class="link">Talk to our team →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="about-band">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow">Who we are</p>
+        <p class="lede">"In a country where Forex was once locked behind state banks, six Ethiopians opened the door."</p>
+
+        <div class="fact-strip">
+          <div class="fact">
+            <div class="num">Aug 2024</div>
+            <div class="lab">Founded</div>
+          </div>
+          <div class="fact">
+            <div class="num">Oct 7, 2024</div>
+            <div class="lab">First branch opened</div>
+          </div>
+          <div class="fact">
+            <div class="num">$1.5M</div>
+            <div class="lab">Founding capital</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-body">
+        <p>Ethio Forex Trading S.C. is a premier money exchange service providing fast, reliable, and competitive currency exchange solutions for individuals and businesses. Since our founding, we've become a trusted partner for clients seeking to exchange currency safely and efficiently.</p>
+        <p><strong>Founded by six Ethiopians</strong> with a capital of $1.5 million in August 2024, Ethio Forex made history as <strong>the first foreign currency exchange bureau opened in Ethiopia</strong>, welcoming its first clients on October 7, 2024.</p>
+        <p>We're a leading forex trading firm dedicated to exceptional service and solutions for individual and institutional clients — built on a foundation of transparency, innovation, and customer satisfaction in Ethiopia's foreign exchange market.</p>
+
+        <div class="shareholder-list">
+          <div class="row"><span>Ephrem Tesfaye</span><span class="role">Shareholder</span></div>
+          <div class="row"><span>Merkebu Tefera</span><span class="role">Shareholder</span></div>
+          <div class="row"><span>Abdulselam Ibrahim</span><span class="role">Shareholder</span></div>
+          <div class="row"><span>Yesak Tigabu</span><span class="role">Shareholder</span></div>
+          <div class="row"><span>Jafer Serur</span><span class="role">Shareholder</span></div>
+          <div class="row"><span>Mikias Kassahun</span><span class="role">Shareholder</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BRANCHES ============ -->
+<section id="branches" class="branches-band">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Find us</p>
+      <h2>Our branches</h2>
+      <p>From our flagship at the Ethiopia Hotel to new locations across Addis Ababa, we're expanding to make currency exchange easier to reach.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="t-item open">
+        <div>
+          <span class="date mono">07 OCT 2024</span>
+          <h4>Ethiopia Hotel Branch</h4>
+          <p>Our flagship branch — beside the CBE headquarters, Addis Ababa.</p>
+        </div>
+        <span class="status live">Open now</span>
+      </div>
+      <div class="t-item open">
+        <div>
+          <span class="date mono">28 DEC 2024</span>
+          <h4>AU Area Branch</h4>
+          <p>Serving clients near the African Union conference area.</p>
+        </div>
+        <span class="status live">Open now</span>
+      </div>
+      <div class="t-item open">
+        <div>
+          <span class="date mono">2024</span>
+          <h4>Kazanchis Branch</h4>
+          <p>Convenient access in the heart of the Kazanchis business district.</p>
+        </div>
+        <span class="status live">Open now</span>
+      </div>
+      <div class="t-item">
+        <div>
+          <span class="date mono">COMING SOON</span>
+          <h4>Bole Airport Branch</h4>
+          <p>A dedicated counter near Bole International Airport for travelers.</p>
+        </div>
+        <span class="status soon">Opening soon</span>
+      </div>
+    </div>
+
+    <div class="branch-map-note">
+      Heading to our Ethiopia Hotel branch? <a href="https://maps.app.goo.gl/3j6NTAQZ67rn9Dtz8" target="_blank" rel="noopener">Get directions on Google Maps →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RATES ============ -->
+<section id="rates" class="rates-band">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Daily rate</p>
+      <h2>Today's indicative rates</h2>
+      <p>Sample cash-note rates for popular currencies. Rates are updated daily at our branches — commission is charged on the selling price.</p>
+    </div>
+
+    <div class="rates-table">
+      <div class="r-head">
+        <span>Currency</span>
+        <span>We buy</span>
+        <span>We sell</span>
+        <span class="chg-col">24h</span>
+      </div>
+      <div class="r-row">
+        <span class="ccy"><span class="flag mono">USD</span> US Dollar</span>
+        <span class="mono-num">127.40</span>
+        <span class="mono-num">130.10</span>
+        <span class="chg-col mono-num" style="color:#7FBF8C;">▲ 0.4%</span>
+      </div>
+      <div class="r-row">
+        <span class="ccy"><span class="flag mono">EUR</span> Euro</span>
+        <span class="mono-num">138.20</span>
+        <span class="mono-num">141.55</span>
+        <span class="chg-col mono-num" style="color:#D98C7A;">▼ 0.2%</span>
+      </div>
+      <div class="r-row">
+        <span class="ccy"><span class="flag mono">GBP</span> British Pound</span>
+        <span class="mono-num">161.05</span>
+        <span class="mono-num">165.30</span>
+        <span class="chg-col mono-num" style="color:#7FBF8C;">▲ 0.1%</span>
+      </div>
+      <div class="r-row">
+        <span class="ccy"><span class="flag mono">AED</span> UAE Dirham</span>
+        <span class="mono-num">34.60</span>
+        <span class="mono-num">35.70</span>
+        <span class="chg-col mono-num" style="color:#7FBF8C;">▲ 0.3%</span>
+      </div>
+      <div class="r-row">
+        <span class="ccy"><span class="flag mono">SAR</span> Saudi Riyal</span>
+        <span class="mono-num">33.85</span>
+        <span class="mono-num">34.90</span>
+        <span class="chg-col mono-num" style="color:var(--ink-soft);">— 0.0%</span>
+      </div>
+    </div>
+    <p class="rates-disclaimer">* Illustrative figures for layout purposes — please confirm live rates with our branch team before any transaction.</p>
+    <div class="rates-cta">
+      <a href="#contact" class="btn btn-gold">Confirm today's live rate</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOCIAL ============ -->
+<section class="social-band">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Stay connected</p>
+      <h2>Follow Ethio Forex</h2>
+      <p>Get daily rate updates, branch news, and behind-the-scenes moments from our team.</p>
+    </div>
+
+    <div class="social-grid">
+      <a class="social-card" href="https://www.tiktok.com/@ethioforex?_r=1&_t=ZS-97aB2L9zwLF" target="_blank" rel="noopener">
+        <div class="s-left">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+          </div>
+          <div>
+            <h4>TikTok</h4>
+            <span>@ethioforex</span>
+          </div>
+        </div>
+        <span class="go mono">Watch →</span>
+      </a>
+
+      <a class="social-card" href="https://x.com/Ethioforexrate" target="_blank" rel="noopener">
+        <div class="s-left">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-7-6.2 7H1.3l8.1-9.3L1 2h7l4.9 6.4L18.9 2zm-2.4 18h1.9L7.6 4H5.6l10.9 16z"/></svg>
+          </div>
+          <div>
+            <h4>X (Twitter)</h4>
+            <span>@Ethioforexrate</span>
+          </div>
+        </div>
+        <span class="go mono">Follow →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact-band">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Visit, call, or message us</h2>
+      <p>Interested in working with us? Fill out the form and our team will get back to you shortly — we can't wait to hear from you.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="lab">Address</div>
+            <div class="val">Ethiopia Hotel, beside CBE Headquarters<br>Addis Ababa, Ethiopia</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><path d="M2 6h20v12H2z"/></svg>
+          </div>
+          <div>
+            <div class="lab">Email</div>
+            <div class="val"><a href="mailto:ethioforex@outlook.com">ethioforex@outlook.com</a></div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="lab">Phone &amp; WhatsApp</div>
+            <div class="val"><a href="tel:+251987888844">+251 98 788 8844</a></div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </div>
+          <div>
+            <div class="lab">Telegram</div>
+            <div class="val">@ethi0f0rex</div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <h3>Send us a message</h3>
+        <p>We'll respond as quickly as we can — usually within one business day.</p>
+        <div class="two-col">
+          <div class="form-row">
+            <label for="fname">Full name</label>
+            <input id="fname" type="text" placeholder="Abebe Kebede" required>
+          </div>
+          <div class="form-row">
+            <label for="fphone">Phone</label>
+            <input id="fphone" type="tel" placeholder="+251 9XX XXX XXX" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="fsubject">I'm interested in</label>
+          <select id="fsubject">
+            <option>Cash notes exchange</option>
+            <option>Pre-order for travel</option>
+            <option>General inquiry</option>
+            <option>Job opportunities</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="fmsg">Message</label>
+          <textarea id="fmsg" placeholder="Tell us how we can help..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">Send message</button>
+        <p class="form-note">By submitting, you agree to be contacted by Ethio Forex Trading S.C.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="mark">EF</span>
+          <span>Ethio Forex<small>Trading S.C.</small></span>
+        </a>
+        <p>Ethiopia's first private foreign currency exchange bureau — fast, reliable, and competitive currency exchange for individuals and businesses, since 2024.</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#branches">Branches</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:ethioforex@outlook.com">ethioforex@outlook.com</a></li>
+          <li><a href="tel:+251987888844">+251 98 788 8844</a></li>
+          <li>Telegram: @ethi0f0rex</li>
+          <li>WhatsApp: +251 98 788 8844</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Follow us</h5>
+        <div class="footer-socials">
+          <a href="https://www.tiktok.com/@ethioforex?_r=1&_t=ZS-97aB2L9zwLF" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+          </a>
+          <a href="https://x.com/Ethioforexrate" target="_blank" rel="noopener" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-7-6.2 7H1.3l8.1-9.3L1 2h7l4.9 6.4L18.9 2zm-2.4 18h1.9L7.6 4H5.6l10.9 16z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Ethio Forex Trading S.C. All rights reserved.</span>
+      <span>Addis Ababa, Ethiopia · Beside CBE Headquarters</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Build ticker content dynamically and duplicate for seamless loop
+  const rates = [
+    {c:'USD', label:'US Dollar', buy:'127.40', sell:'130.10', dir:'up'},
+    {c:'EUR', label:'Euro', buy:'138.20', sell:'141.55', dir:'down'},
+    {c:'GBP', label:'British Pound', buy:'161.05', sell:'165.30', dir:'up'},
+    {c:'AED', label:'UAE Dirham', buy:'34.60', sell:'35.70', dir:'up'},
+    {c:'SAR', label:'Saudi Riyal', buy:'33.85', sell:'34.90', dir:'flat'},
+    {c:'CAD', label:'Canadian Dollar', buy:'92.10', sell:'94.80', dir:'up'},
+  ];
+  const arrow = {up:'▲', down:'▼', flat:'—'};
+  const cls = {up:'up', down:'down', flat:''};
+
+  function buildTickerHTML(){
+    return rates.map(r => `
+      <div class="ticker-item">
+        <span class="cur">${r.c}</span>
+        <span>Buy ${r.buy}</span>
+        <span>Sell ${r.sell}</span>
+        <span class="${cls[r.dir]}">${arrow[r.dir]}</span>
+      </div>
+    `).join('');
+  }
+  const track = document.getElementById('tickerTrack');
+  track.innerHTML = buildTickerHTML() + buildTickerHTML();
+
+  function handleSubmit(e){
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    const original = btn.textContent;
+    btn.textContent = 'Message sent ✓';
+    btn.style.background = '#3E7A4D';
+    setTimeout(() => {
+      btn.textContent = original;
+      btn.style.background = '';
+      e.target.reset();
+    }, 2400);
+  }
+</script>
+
+</body>
+</html>
